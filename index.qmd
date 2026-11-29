@@ -176,6 +176,7 @@ These are subject to change.
 
 <a href="Files/Quiz_Material/Qz09_PracProb_Blank.pdf" target="_blank"><button type="button" class="btn btn-primary">Practice Problems</button></a> <a href="Files/Quiz_Material/Qz09_PracProb_Solns.pdf" target="_blank"><button type="button" class="btn btn-primary">Solutions</button></a>
     -   The formula sheet is attached at the end of the practice problems.
+<a href="Files/Quiz_Material/Qz09_VA_Solns.pdf" target="_blank"><button type="button" class="btn btn-primary">VA Solutions</button></a>    
 
 
 

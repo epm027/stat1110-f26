@@ -168,9 +168,14 @@ These are subject to change.
 
 <h3>Final-Related Documents</h3>
 
-<a href="Files/Quiz_Material/FinRevProb_Blank.pdf" target="_blank"><button type="button" class="btn btn-primary">Problems for Thursday's Review</button></a>
+<a href="Files/Quiz_Material/FinRevProb_Blank.pdf" target="_blank"><button type="button" class="btn btn-primary">Problems for Thursday's Review</button></a> <a href="Files/Quiz_Material/FinRevProb_Solns.pdf" target="_blank"><button type="button" class="btn btn-primary">Solutions</button></a> Please check the slides linked above ("Thursday Slides") as well.
 
 <a href="Files/Quiz_Material/Summary Table - Two Mean and Paired.pdf" target="_blank"><button type="button" class="btn btn-primary">Summary Table: Two Means / Paired</button></a> <a href="Files/Quiz_Material/Summary Table - Multiple Groups.pdf" target="_blank"><button type="button" class="btn btn-primary">Summary Table: Multiple Groups</button></a>
+
+<a href="Files/Final/Study Guide Post-MT02.pdf" target="_blank"><button type="button" class="btn btn-primary">Post-MT02 Study Guide</button></a> **Look at the MT01 and MT02 study guides too.**
+
+<a href="Files/Final/PostMT02_PracProb_Blank.pdf" target="_blank"><button type="button" class="btn btn-primary">Post-MT02 Practice Problems</button></a> <a href="Files/Final/PostMT02_PracProb_Solns.pdf" target="_blank"><button type="button" class="btn btn-primary">Solutions</button></a> 
+
 
 <h3>Quiz11-Related Documents</h3>
 
